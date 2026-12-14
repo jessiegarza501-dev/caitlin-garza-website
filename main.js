@@ -43,3 +43,4 @@ document.querySelectorAll('.vwrap').forEach(function(w){
   });
 });
 })();
+(function(){var p=/portfolio/.test(location.pathname)?'portfolio':'';document.querySelectorAll('.pills a').forEach(function(a){if(p&&/portfolio/.test(a.getAttribute('href')))a.setAttribute('aria-current','page')})})();
