@@ -33,3 +33,11 @@ img{display:block}
 .arr svg{width:16px;height:16px;fill:none;stroke:#1b1a1a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .arr.next{right:calc(24*var(--u))}.arr.prev{left:calc(24*var(--u))}
 .arr[hidden]{display:none}
+.vwrap{cursor:pointer}
+.vwrap .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.vwrap:hover .play{background:#fff}
+.vwrap .play svg{width:24px;height:24px;fill:#1b1a1a;margin-left:4px}
+.vm{position:fixed;inset:0;z-index:200;background:rgba(27,26,26,.88);display:flex;align-items:center;justify-content:center}
+.vm[hidden]{display:none}
+.vm video{max-width:92vw;max-height:90vh;background:#000;box-shadow:0 10px 40px rgba(0,0,0,.5);border-radius:6px}
+.vm .x{position:absolute;top:8px;right:14px;background:none;border:0;color:#fff;font-size:46px;cursor:pointer;line-height:1;padding:8px 12px}

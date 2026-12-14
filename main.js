@@ -25,3 +25,21 @@ document.querySelectorAll('.strip').forEach(function(s){
   s.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);addEventListener('load',upd);upd();
 });
 })();
+(function(){
+var vm=document.createElement('div');vm.className='vm';vm.hidden=true;
+vm.innerHTML='<button class="x" aria-label="Close">×</button><video controls playsinline></video>';
+document.body.appendChild(vm);
+var mv=vm.querySelector('video');
+function close(){vm.hidden=true;mv.pause();mv.removeAttribute('src');mv.load()}
+vm.querySelector('.x').onclick=close;
+vm.addEventListener('click',function(e){if(e.target===vm)close()});
+addEventListener('keydown',function(e){if(!vm.hidden&&e.key==='Escape')close()});
+document.querySelectorAll('.vwrap').forEach(function(w){
+  var v=w.querySelector('video');v.removeAttribute('controls');v.controls=false;v.style.pointerEvents='none';
+  var p=document.createElement('div');p.className='play';p.innerHTML='<svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>';w.appendChild(p);
+  w.addEventListener('click',function(){
+    mv.poster=v.getAttribute('poster')||'';mv.src=v.getAttribute('src');vm.hidden=false;
+    var pr=mv.play();if(pr&&pr.catch)pr.catch(function(){});
+  });
+});
+})();
