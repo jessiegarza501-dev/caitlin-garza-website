@@ -41,3 +41,6 @@ img{display:block}
 .vm[hidden]{display:none}
 .vm video{max-width:92vw;max-height:90vh;background:#000;box-shadow:0 10px 40px rgba(0,0,0,.5);border-radius:6px}
 .vm .x{position:absolute;top:8px;right:14px;background:none;border:0;color:#fff;font-size:46px;cursor:pointer;line-height:1;padding:8px 12px}
+
+a.abs>img{width:100%;height:auto}
+html,body{overflow-y:visible}
