@@ -22,7 +22,7 @@ document.querySelectorAll('.strip').forEach(function(s){
   function upd(){place();pv.hidden=s.scrollLeft<4;nx.hidden=s.scrollLeft+s.clientWidth>=s.scrollWidth-4}
   nx.onclick=function(){s.scrollBy({left:s.clientWidth*.8,behavior:'smooth'})};
   pv.onclick=function(){s.scrollBy({left:-s.clientWidth*.8,behavior:'smooth'})};
-  s.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);addEventListener('load',upd);upd();
+  s.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);addEventListener('load',upd);upd();s.addEventListener('load',upd,true);if(window.ResizeObserver){var ro=new ResizeObserver(upd);ro.observe(s);[].forEach.call(s.children,function(c){ro.observe(c)})}setTimeout(upd,1500);setTimeout(upd,4000);
 });
 })();
 (function(){
