@@ -56,3 +56,63 @@ html,body{overflow-y:visible}
 .copy{top:calc(388*var(--u))}
 .soc{top:calc(327*var(--u))}
 .copy{top:calc(372*var(--u))}
+
+/* ---------- phone layout ---------- */
+.menu,.mconnect,.seemore{display:none}
+@media (max-width:767px){
+ :root{--m:calc(100vw/375)}
+ .hdr{height:58px}
+ .logo{display:none}
+ .connect{display:none}
+ .menu{display:block;position:absolute;left:50%;top:11px;transform:translateX(-50%);width:36px;height:36px;background:none;border:0;padding:0;cursor:pointer}
+ .menu span{display:block;width:24px;height:2px;margin:6px auto;background:#f4d2d0;border-radius:2px}
+ .pills{display:none;position:absolute;left:0;right:0;top:58px;bottom:auto;transform:none;flex-direction:column;gap:10px;background:#1b1a1a;padding:16px 24px 22px;z-index:20}
+ .hdr.open .pills{display:flex}
+ .pills a{font:400 17px/1 Helvetica,Arial,sans-serif;padding:13px 16px;text-align:center;border-radius:8px}
+ .mconnect{display:block;background:#fbe8e6;color:#1b1a1a;text-decoration:none;font:400 16px/1 Georgia,serif;padding:13px 16px;text-align:center}
+ .pills a[aria-current]{text-decoration:underline}
+
+ /* home */
+ body:not(.pf) main>section:nth-child(1){height:217px!important}
+ body:not(.pf) main>section:nth-child(1)>img:nth-of-type(1){left:0!important;top:0!important;width:100%!important}
+ body:not(.pf) main>section:nth-child(1)>img:nth-of-type(2){left:58px!important;top:175px!important;width:260px!important}
+ body:not(.pf) main>section:nth-child(2){height:943px!important}
+ body:not(.pf) main>section:nth-child(2)>.abs{left:117px!important}
+ body:not(.pf) main>section:nth-child(2)>.abs:nth-child(1){top:107px!important}
+ body:not(.pf) main>section:nth-child(2)>.abs:nth-child(2){top:369px!important}
+ body:not(.pf) main>section:nth-child(2)>.abs:nth-child(3){top:631px!important}
+ .vwrap{width:141px!important;height:251px!important}
+ .seemore{display:flex;position:absolute;left:50%;top:897px;transform:translateX(-50%);width:104px;height:32px;align-items:center;justify-content:center;background:#f4d2d0;color:#1b1a1a;text-decoration:none;border:1px solid #1b1a1a;border-radius:6px;font:400 14px/1 Helvetica,Arial,sans-serif}
+ body:not(.pf) main>section:nth-child(3){height:192px!important}
+ body:not(.pf) main>section:nth-child(4){height:207px!important}
+ body:not(.pf) main>section:nth-child(4)>.strip{top:63px!important;height:121px!important;padding-left:19px!important;gap:20px!important}
+ body:not(.pf) main>section:nth-child(4)>img:nth-of-type(2){left:-13px!important;top:-9px!important;width:103px!important;height:190px!important;object-fit:cover}
+ body:not(.pf) main>section:nth-child(4)>img:nth-of-type(3){left:279px!important;top:-9px!important;width:122px!important;height:191px!important;object-fit:cover}
+ body:not(.pf) main>section:nth-child(5){height:222px!important}
+ body:not(.pf) main>section:nth-child(5)>.btn{left:227px!important;top:166px!important;width:92px!important;height:30px!important;font-size:12px!important;border-radius:5px!important}
+
+ /* portfolio (only matches portfolio.html's 4 sections) */
+ body.pf main>section:nth-child(1){height:192px!important}
+ body.pf main>section:nth-child(2){height:361px!important}
+ body.pf main>section:nth-child(2)>.strip{top:149px!important;height:183px!important;padding-left:11px!important;gap:20px!important}
+ body.pf main>section:nth-child(3){height:320px!important}
+ body.pf main>section:nth-child(3)>.strip{top:136px!important;height:159px!important;padding-left:19px!important;gap:20px!important}
+ body.pf main>section:nth-child(3) .vwrap{width:283px!important;height:159px!important}
+ body.pf main>section:nth-child(4){height:340px!important}
+ body.pf main>section:nth-child(4)>.strip{top:70px!important;height:210px!important;padding-left:19px!important;gap:16px!important}
+ body.pf main>section:nth-child(2) .vwrap{width:103px!important;height:183px!important}
+
+ .vwrap .play{width:44px;height:44px;margin:-22px 0 0 -22px}
+ .vwrap .play svg{width:17px;height:17px}
+ .arr{width:34px;height:34px}.arr.next{right:8px}.arr.prev{left:8px}
+ .arr svg{width:13px;height:13px}
+ .strip{padding-right:19px!important}
+ .totop{width:42px;height:42px;right:14px;bottom:14px}
+
+ .foot{height:200px!important}
+ .foot>a.abs{width:130px!important;top:22px!important}
+ .soc{top:112px!important;gap:10px}
+ .soc a{width:24px;min-width:24px}
+ .copy{top:154px!important;font-size:12px!important;padding:0 10px}
+ .vm video{max-width:96vw;max-height:80vh}
+}

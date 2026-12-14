@@ -52,3 +52,6 @@ b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
 function t(){b.classList.toggle('show',window.scrollY>400)}
 addEventListener('scroll',t,{passive:true});t();
 })();
+(function(){var h=document.querySelector('.hdr'),m=h.querySelector('.menu');
+m.onclick=function(){var o=h.classList.toggle('open');m.setAttribute('aria-expanded',o)};
+h.querySelectorAll('.pills a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open')})});})();
