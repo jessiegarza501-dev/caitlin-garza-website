@@ -52,3 +52,5 @@ html,body{overflow-y:visible}
 .totop svg{width:18px;height:18px;fill:none;stroke:#1b1a1a;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .pills{top:auto;bottom:1px}
 .logo{width:calc(231*var(--u));top:calc(24*var(--u));left:calc(54*var(--u))}
+.soc{top:calc(343*var(--u))}
+.copy{top:calc(388*var(--u))}
