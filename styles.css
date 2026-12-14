@@ -77,13 +77,13 @@ html,body{overflow-y:visible}
  body:not(.pf) main>section:nth-child(1){height:217px!important}
  body:not(.pf) main>section:nth-child(1)>img:nth-of-type(1){left:0!important;top:0!important;width:100%!important}
  body:not(.pf) main>section:nth-child(1)>img:nth-of-type(2){left:58px!important;top:175px!important;width:260px!important}
- body:not(.pf) main>section:nth-child(2){height:943px!important}
- body:not(.pf) main>section:nth-child(2)>.abs{left:117px!important}
- body:not(.pf) main>section:nth-child(2)>.abs:nth-child(1){top:107px!important}
- body:not(.pf) main>section:nth-child(2)>.abs:nth-child(2){top:369px!important}
- body:not(.pf) main>section:nth-child(2)>.abs:nth-child(3){top:631px!important}
+ body:not(.pf) main>section:nth-child(2){height:490px!important}
+ body:not(.pf) main>section:nth-child(2) .vwrap{width:160px!important;height:285px!important}
+ body:not(.pf) main>section:nth-child(2)>.abs:nth-child(1){left:20px!important;top:107px!important}
+ body:not(.pf) main>section:nth-child(2)>.abs:nth-child(2){left:195px!important;top:107px!important}
+ body:not(.pf) main>section:nth-child(2)>.abs:nth-child(3){display:none!important}
  .vwrap{width:141px!important;height:251px!important}
- .seemore{display:flex;position:absolute;left:50%;top:897px;transform:translateX(-50%);width:104px;height:32px;align-items:center;justify-content:center;background:#f4d2d0;color:#1b1a1a;text-decoration:none;border:1px solid #1b1a1a;border-radius:6px;font:400 14px/1 Helvetica,Arial,sans-serif}
+ .seemore{display:flex;position:absolute;left:50%;top:420px;transform:translateX(-50%);width:104px;height:32px;align-items:center;justify-content:center;background:#f4d2d0;color:#1b1a1a;text-decoration:none;border:1px solid #1b1a1a;border-radius:6px;font:400 14px/1 Helvetica,Arial,sans-serif}
  body:not(.pf) main>section:nth-child(3){height:192px!important}
  body:not(.pf) main>section:nth-child(4){height:207px!important}
  body:not(.pf) main>section:nth-child(4)>.strip{top:63px!important;height:121px!important;padding-left:19px!important;gap:20px!important}
