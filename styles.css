@@ -50,3 +50,4 @@ html,body{overflow-y:visible}
 .totop.show{opacity:1;visibility:visible;transform:none}
 .totop:hover{background:#fbe8e6}
 .totop svg{width:18px;height:18px;fill:none;stroke:#1b1a1a;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pills{top:auto;bottom:1px}
