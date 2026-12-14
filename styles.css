@@ -98,8 +98,8 @@ html,body{overflow-y:visible}
  body.pf main>section:nth-child(3){height:320px!important}
  body.pf main>section:nth-child(3)>.strip{top:136px!important;height:159px!important;padding-left:19px!important;gap:20px!important}
  body.pf main>section:nth-child(3) .vwrap{width:283px!important;height:159px!important}
- body.pf main>section:nth-child(4){height:340px!important}
- body.pf main>section:nth-child(4)>.strip{top:70px!important;height:210px!important;padding-left:19px!important;gap:16px!important}
+ body.pf main>section:nth-child(4){height:372px!important}
+ body.pf main>section:nth-child(4)>.strip{top:172px!important;height:158px!important;padding-left:19px!important;gap:16px!important}
  body.pf main>section:nth-child(2) .vwrap{width:103px!important;height:183px!important}
 
  .vwrap .play{width:44px;height:44px;margin:-22px 0 0 -22px}
