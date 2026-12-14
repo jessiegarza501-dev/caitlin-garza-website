@@ -46,3 +46,7 @@ a.abs>img{width:100%;height:auto}
 html,body{overflow-y:visible}
 .hdr::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(244,210,208,.6)}
 .pills a[aria-current]{text-decoration:underline;text-underline-offset:3px}
+.totop{position:fixed;right:24px;bottom:24px;z-index:90;width:48px;height:48px;border-radius:50%;border:0;background:#d99498;color:#1b1a1a;box-shadow:0 2px 8px rgba(0,0,0,.35);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:#fbe8e6}
+.totop svg{width:18px;height:18px;fill:none;stroke:#1b1a1a;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}

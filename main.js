@@ -45,3 +45,10 @@ document.querySelectorAll('.vwrap').forEach(function(w){
 })();
 (function(){var p=/portfolio/.test(location.pathname)?'portfolio':'';document.querySelectorAll('.pills a').forEach(function(a){if(p&&/portfolio/.test(a.getAttribute('href')))a.setAttribute('aria-current','page')})})();
 document.querySelectorAll('.strip').forEach(function(s){s.style.scrollPaddingLeft=getComputedStyle(s).paddingLeft;s.scrollLeft=0;});
+(function(){
+var b=document.createElement('button');b.className='totop';b.setAttribute('aria-label','Back to top');
+b.innerHTML='<svg viewBox="0 0 18 18"><path d="M3 12l6-6 6 6"/></svg>';document.body.appendChild(b);
+b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+function t(){b.classList.toggle('show',window.scrollY>400)}
+addEventListener('scroll',t,{passive:true});t();
+})();
