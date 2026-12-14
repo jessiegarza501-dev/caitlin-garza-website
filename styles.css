@@ -54,3 +54,5 @@ html,body{overflow-y:visible}
 .logo{width:calc(231*var(--u));top:calc(24*var(--u));left:calc(54*var(--u))}
 .soc{top:calc(343*var(--u))}
 .copy{top:calc(388*var(--u))}
+.soc{top:calc(327*var(--u))}
+.copy{top:calc(372*var(--u))}
